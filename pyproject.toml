@@ -1,0 +1,9 @@
+[project]
+name = "buildpost"
+version = "0.1.0"
+description = "Full-stack FastAPI social content application where users can create accounts, publish posts, and interact through text and media"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "fastapi[standard]>=0.128.8",
+]
